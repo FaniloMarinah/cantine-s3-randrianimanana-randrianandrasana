@@ -22,6 +22,5 @@ Flight::route('GET /', function () {
     ]);
 });
 
-// Vos routes sont à ajouter ici, avant Flight::start() (voir ENONCE.md).
-
+require __DIR__ . '/../src/routes.php';
 Flight::start();

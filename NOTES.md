@@ -4,10 +4,10 @@
 
 | | Nom et prénom | Numéro d'étudiant | Identifiant GitHub ou GitLab |
 |---|---|---|---|
-| Étudiant A | | ETU | |
-| Étudiant B | | ETU | |
+| Étudiant A | | ETU4909 |FaniloMarinah |
+| Étudiant B | | ETU4664 |prisantsa11-alt |
 
-Adresse du dépôt public : 
+Adresse du dépôt public : https://github.com/FaniloMarinah/cantine-s3-randrianimanana-randrianandrasana.git
 
 ---
 

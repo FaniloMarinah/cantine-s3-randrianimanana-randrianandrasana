@@ -13,6 +13,7 @@
 |---|---|---|---|---|
 | 2026-12-18 | Dépôt public créé, premier commit « Projet de départ » | 1c2fbf1 | Page d'accueil affichée | À compléter quand B aura cloné le dépôt |
 | 2026-12-18 | T1 : route `POST /reserver`, enregistrement avec montant 0, message de résultat. Code séparé en `routes.php`, contrôleur et modèles ; `index.php` du professeur conservé avec une ligne ajoutée. | 2c0783f | <N1-09, N1-17 si vérifiés> | À compléter : relecture par B |
+| 2026-12-18 | T2 : R1 (nom, couverts, menu) et R2 (dates, durée), dans `src/Validation/ReservationValidation.php`, appelées par le contrôleur | e44d365 | N1-01 à N1-14 : refusés avec le bon numéro de règle (R1 ou R2) pour les 12 cas de refus, acceptés pour N1-09 et N1-14 | À compléter : relecture par B |
 
 ## Difficultés rencontrées
 

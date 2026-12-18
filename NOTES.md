@@ -79,8 +79,12 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 ---
 
 ## Nos décisions
+- `public/index.php` reste celui du professeur : une seule ligne ajoutée (`require` de `src/routes.php`) pour ne pas l'encombrer.
+- Les routes que nous ajoutons sont dans `src/routes.php`.
+- La route `POST /reserver` est dans `src/Controllers/ReservationController.php`.
+- Les requêtes SQL sont dans les modèles `src/Models/Reservation.php` et `src/Models/Menu.php`, avec des requêtes préparées.
+- Les contrôles R1 à R4 seront appelés dans le contrôleur, dans cet ordre, à l'emplacement marqué par des commentaires.cal
 
-(Écrivez ici les choix du binôme : où se trouve chaque règle, pourquoi, les difficultés.)
 
 ---
 

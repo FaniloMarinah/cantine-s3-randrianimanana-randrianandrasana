@@ -83,8 +83,10 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 - Les routes que nous ajoutons sont dans `src/routes.php`.
 - La route `POST /reserver` est dans `src/Controllers/ReservationController.php`.
 - Les requêtes SQL sont dans les modèles `src/Models/Reservation.php` et `src/Models/Menu.php`, avec des requêtes préparées.
-- Les contrôles R1 à R4 seront appelés dans le contrôleur, dans cet ordre, à l'emplacement marqué par des commentaires.cal
-
+- R1 et R2 sont dans `src/Validation/ReservationValidation.php` (méthodes `r1` et `r2`). Elles renvoient `null` si tout est correct, sinon le message d'erreur qui commence par le numéro de la règle.
+- Le contrôleur les appelle avant l'enregistrement, avec `??=` : le premier refus s'affiche seul et rien n'est enregistré.
+- Les couverts sont vérifiés comme du texte fait de chiffres seulement (refus de « abc » et « 12,5 »), puis comparés à 1 et 50.
+- Une date inexistante comme le 2026-02-30 est refusée : on reformate la date obtenue et on la compare au texte saisi.
 
 ---
 

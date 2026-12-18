@@ -12,7 +12,7 @@
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
 |---|---|---|---|---|
 | 2026-12-18 | Dépôt public créé, premier commit « Projet de départ » | 1c2fbf1 | Page d'accueil affichée | À compléter quand B aura cloné le dépôt |
-| 2026-12-18 | T1 : route `POST /reserver`, enregistrement avec montant 0, message de résultat. Code séparé en `routes.php`, contrôleur et modèles ; `index.php` du professeur conservé avec une ligne ajoutée. | 2c0783f | <N1-09, N1-17 si vérifiés> |Fait: relecture par B | 
+| 2026-12-18 | T1 : route `POST /reserver`, enregistrement avec montant 0, message de résultat. Code séparé en `routes.php`, contrôleur et modèles ; `index.php` du professeur conservé avec une ligne ajoutée. | 2c0783f | <N1-09, N1-17 si vérifiés> | À compléter : relecture par B |
 
 ## Difficultés rencontrées
 

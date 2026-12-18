@@ -6,7 +6,7 @@ namespace App\Controllers;
 
 use App\Models\Menu;
 use App\Models\Reservation;
-
+use App\Validation\ReservationValidation;
 final class ReservationController
 {
     /** POST /reserver : contrôles puis enregistrement. */
@@ -30,9 +30,8 @@ final class ReservationController
         ];
 
         // Contrôles, dans l'ordre : le premier refus s'affiche seul.
-        $erreur = null;
-        // R1 et R2 : T2 (étudiant A), à brancher ici.
-        // R3 et R4 : T3 (étudiant B), à brancher ici.
+        $erreur = ReservationValidation::r1($client, $menu, $couverts);
+        $erreur ??= ReservationValidation::r2($dateDebut, $dateFin);
 
         if ($erreur !== null) {
             $this->afficher($erreur, 'erreur', $saisie, $dateJour);
